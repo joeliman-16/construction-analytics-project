@@ -47,3 +47,7 @@ This project analyzes construction project data to identify cost overruns, delay
 2. Delay analysis by location and season
 3. Risk factors affecting project performance
 4. Recommendations for cost and delay optimization
+=======
+# construction-analytics-project
+Construction Project Cost &amp; Delay Analysis Using Data Analytics
+>>>>>>> f9e497095346b48bc85d74f2e9e79c16d622a285
